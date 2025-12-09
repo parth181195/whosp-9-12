@@ -1,0 +1,17 @@
+{
+  "name": "angular-forms-workshop",
+  "version": "1.0.0",
+  "description": "Angular Forms & Validations Workshop with Slidev",
+  "type": "module",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/theme-default": "^0.25.0"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^0.50.0"
+  }
+}
